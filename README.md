@@ -163,8 +163,8 @@ EduTask implements GitFlow with explicit milestone baselines:
 
 ---
 
-## 🎓 Academic Viva Reference: Problem Analysis vs. Project Status Monitoring
-For detailed answers to all viva voce questions, refer to [`docs/VIVA_PREPARATION_GUIDE.md`](docs/VIVA_PREPARATION_GUIDE.md).
+## 🎓 Academic Reference: Problem Analysis vs. Project Status Monitoring
+
 
 - **Problem Analysis:** Investigates user pain points, defines requirements (SRS), and evaluates constraints during project inception.
 - **Project Status Monitoring:** Tracks actual progress against approved baselines (Gantt, CPM Float, EVM, CI/CD logs, Uptime) during execution to detect variances and apply corrective control.
