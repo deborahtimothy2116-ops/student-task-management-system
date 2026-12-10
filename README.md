@@ -170,4 +170,3 @@ For detailed answers to all viva voce questions, refer to [`docs/VIVA_PREPARATIO
 - **Project Status Monitoring:** Tracks actual progress against approved baselines (Gantt, CPM Float, EVM, CI/CD logs, Uptime) during execution to detect variances and apply corrective control.
 
 ---
-*Course: 231CS523 Software Engineering &bull; Unit-V Supporting Activity (20 Marks)*
