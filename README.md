@@ -1,8 +1,7 @@
 # EduTask: Student Task Management System
-### End-to-End Project Management & DevOps Implementation (20 Marks)
+### End-to-End Project Management & DevOps Implementation (ASSIGNMENET 5)
 **Course:** Software Engineering (Lab Integrated) - 231CS523  
-**Competencies:** CO5 | Bloom's Taxonomy: Analysis (AN), Application (AP)  
-**Program Outcomes:** PO5 (Modern Tool Usage), PO9 (Team Work), PO11 (Project Management & Finance)  
+  
 
 ---
 
