@@ -12,14 +12,14 @@ This repository serves as the complete implementation for the **Unit-V Supportin
 
 ---
 
-## 🎯 Deliverables Checklist (Evaluation Rubric: 20 Marks)
+## 🎯 Deliverables Checklist 
 
-| Deliverable | Description | Location / Status | Marks |
-| :--- | :--- | :--- | :---: |
-| **Deliverable 1** | **GitHub Repository & SCM History** | [GitHub Repo](https://github.com/deborahtimothy2116-ops/student-task-management-system) &bull; Branches: `main`, `develop`, `feature/cr-101-workload-estimator` &bull; Tags: `v1.0`, `v1.1` | **5M** |
-| **Deliverable 2** | **Project Scheduling & Gantt Chart** | Vector PDF: [`docs/Gantt_Chart.pdf`](docs/Gantt_Chart.pdf) & HTML view: [`docs/gantt_chart.html`](docs/gantt_chart.html) | **5M** |
-| **Deliverable 3** | **DevOps CI/CD Pipeline & Tests** | GitHub Actions [`ci-cd.yml`](.github/workflows/ci-cd.yml), PyTest JUnit XML [`junit-report.xml`](tests/junit-report.xml) | **7M** |
-| **Deliverable 4** | **4-Page Report & Viva Guide** | Report: [`docs/PROJECT_REPORT_4_PAGE.md`](docs/PROJECT_REPORT_4_PAGE.md), Viva: [`docs/VIVA_PREPARATION_GUIDE.md`](docs/VIVA_PREPARATION_GUIDE.md) | **3M** |
+| Deliverable | Description | Location / Status |
+| :--- | :--- | :--- | 
+| **Deliverable 1** | **GitHub Repository & SCM History** | [GitHub Repo](https://github.com/deborahtimothy2116-ops/student-task-management-system) &bull; Branches: `main`, `develop`, `feature/cr-101-workload-estimator` &bull; Tags: `v1.0`, `v1.1` |
+| **Deliverable 2** | **Project Scheduling & Gantt Chart** | Vector PDF: [`docs/Gantt_Chart.pdf`](docs/Gantt_Chart.pdf) & HTML view: [`docs/gantt_chart.html`](docs/gantt_chart.html) | 
+| **Deliverable 3** | **DevOps CI/CD Pipeline & Tests** | GitHub Actions [`ci-cd.yml`](.github/workflows/ci-cd.yml), PyTest JUnit XML [`junit-report.xml`](tests/junit-report.xml) |
+| **Deliverable 4** | **4-Page Report & Viva Guide** | Report: [`docs/PROJECT_REPORT_4_PAGE.md`](docs/PROJECT_REPORT_4_PAGE.md), Viva: [`docs/VIVA_PREPARATION_GUIDE.md`](docs/VIVA_PREPARATION_GUIDE.md) | 
 
 ---
 
