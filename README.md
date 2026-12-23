@@ -1,5 +1,5 @@
 # EduTask: Student Task Management System
-### End-to-End Project Management & DevOps Implementation (ASSIGNMENET 5)
+### End-to-End Project Management & DevOps Implementation (ASSIGNMENT 5)
 **Course:** Software Engineering (Lab Integrated) - 231CS523  
   
 
